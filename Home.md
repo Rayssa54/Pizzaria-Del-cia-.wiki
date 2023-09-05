@@ -1,4 +1,4 @@
-# Projeto - Aplicação Web para Pizzaria com Delivery
+# Projeto - Aplicação Web para Pizzaria 
 
 ## 1. Propósito:
 Este projeto tem como objetivo desenvolver uma aplicação web para melhorar o processo de pedidos e entregas da Pizzaria Delícia .
